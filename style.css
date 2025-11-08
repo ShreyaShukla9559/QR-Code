@@ -1,0 +1,129 @@
+:root {
+    --baseColor: #606468;
+    --htmlFontSize: 100%;
+    --bodyBackgroundColor: #2c3338;
+    --bodyColor: white; /* Change to white for readability */
+    --bodyFontFamily: "Open Sans", sans-serif; /* Add fallback */
+    --bodyFontSize: 0.875rem;
+    --bodyFontWeight: 400;
+    --bodyLineHeight: 1.5;
+    --anchorColor: #eee;
+    --formGap: 0.875rem;
+    --loginBorderRadius: 0.25rem; /* Correct typo in property name */
+    --loginColor: #eee;
+    --loginInputBackgroundColor: #3b4148;
+    --loginInputHoverBackgroundColor: #434a52;
+    --loginLabelBackgroundColor: #363b41;
+    --loginSubmitBackgroundColor: #ea4c88;
+    --loginSubmitColor: #eee;
+    --loginSubmitHoverBackgroundColor: #d44179;
+  }
+  
+  .grid {
+    inline-size: 90%;
+    margin-inline: auto;
+    max-inline-size: 20rem;
+    display: grid;
+  }
+  
+  .hidden {
+    position: absolute;
+    clip: rect(0 0 0 0);
+    height: 1px;
+    width: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    border: 0;
+  }
+  
+  .icon {
+    block-size: 1em;
+    inline-size: 1em;
+    display: inline-block;
+    fill: var(--iconFill);
+    vertical-align: middle;
+  }
+  
+  html {
+    box-sizing: border-box;
+    font-size: var(--htmlFontSize);
+  }
+  
+  body {
+    background-color: var(--bodyBackgroundColor);
+    color: var(--bodyColor);
+    font-family: var(--bodyFontFamily);
+    font-size: var(--bodyFontSize);
+    font-weight: var(--bodyFontWeight);
+    line-height: var(--bodyLineHeight);
+    margin: 0;
+    min-block-size: 100vh;
+    display: grid;
+    place-items: center;
+  }
+  
+  a {
+    color: var(--anchorColor);
+    outline: none; /* Use 'none' for better accessibility */
+    text-decoration: none;
+  }
+  
+  a:focus,
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  input,
+  textarea,
+  select,
+  option,
+  input[type="submit"] {
+    background-image: none;
+    border: 0;
+    color: inherit;
+    font: inherit;
+    margin: 0;
+    outline: none; /* Use 'none' for better accessibility */
+    padding: 0;
+    transition: background-color 0.3s;
+    inline-size: 100%;
+  }
+  
+  input[type="submit"] {
+    cursor: pointer;
+  }
+  
+  .login {
+    /* Add your specific login form styles here */
+  }
+  
+  textarea,
+  select,
+  option {
+    background-color: var(--loginInputBackgroundColor);
+    border-bottom-left-radius: var(--loginBorderRadius);
+    border-top-left-radius: var(--loginBorderRadius);
+  }
+  
+  textarea:focus,
+  textarea:hover {
+    background-color: var(--loginInputHoverBackgroundColor);
+  }
+  
+  input[type="submit"] {
+    background-color: var(--loginSubmitBackgroundColor);
+    color: var(--loginSubmitColor);
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  
+  input[type="submit"]:focus,
+  input[type="submit"]:hover {
+    background-color: var(--loginSubmitHoverBackgroundColor);
+  }
+  
+  p {
+    margin-block: 1.5rem;
+    text-align: center;
+  }  
